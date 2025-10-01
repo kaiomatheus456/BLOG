@@ -48,12 +48,7 @@ $criterio = [
 ];
 
 if (!empty($busca)) {
-    $criterio[] = [
-        'AND',
-        'texto',
-        'like',
-        "%{$busca}%"
-    ];
+  $criterio[] = ['AND', 'texto', 'like', "%{$busca}%"];
 }
 
 $posts = buscar(
